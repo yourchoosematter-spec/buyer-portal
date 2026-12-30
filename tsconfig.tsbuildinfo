@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/demoscenariobar.tsx","./src/components/orderitemstable.tsx","./src/components/orderstatusstepper.tsx","./src/components/ordersummarysidebar.tsx","./src/data/orderdata.ts","./src/types/order.ts","./src/utils/format.ts"],"version":"5.9.3"}
